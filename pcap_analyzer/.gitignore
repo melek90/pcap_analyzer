@@ -1,0 +1,9 @@
+# Secrets - never commit your real .env
+.env
+
+# Generated reports
+reports/
+extracted/
+# Python
+__pycache__/
+*.pyc

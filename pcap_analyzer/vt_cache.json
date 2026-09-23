@@ -1,0 +1,10 @@
+{
+  "7bf349934386e824c8d6d1788dd86a7f2452f4fb5e595b21bf9ff04c966fbc8e": {
+    "status": "not_found",
+    "severity": "INFO",
+    "detections": 0,
+    "total": 0,
+    "message": "Hash not found in VirusTotal database",
+    "vt_url": null
+  }
+}
